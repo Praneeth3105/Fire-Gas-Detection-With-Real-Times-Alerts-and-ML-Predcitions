@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "fire_gas_system": {
+      ".read": "auth != null && auth.uid === 'mBzm2nxU7fU6dYycEkKdKQPXGVq2'",
+      ".write": "auth != null && auth.uid === 'mBzm2nxU7fU6dYycEkKdKQPXGVq2'"
+    }
+  }
+}
